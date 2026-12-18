@@ -93,7 +93,7 @@
 &kp TAB    &kp Q              &kp W                  &kp E         &kp R                     &kp T                                     &kp Y          &kp U                      &kp I         &kp O                   &kp P     &kp MINUS
 &kp ESC    &HmRwL LEFT_GUI A  &HmRwL LEFT_CONTROL S  &HmRwL TAB D  &HmRwShiftL LEFT_SHIFT F  &kp G                                     &kp H          &HmrwShiftR RIGHT_SHIFT J  &HmRwR TAB K  &HmRwR RIGHT_CONTROL L  &kp SEMI  &kp SQT
 &kp LSHFT  &kp Z              &kp X                  &kp C         &kp V                     &kp B        &kp LBKT        &kp RBKT     &kp N          &kp M                      &kp COMMA     &kp DOT                 &kp FSLH  &kp RSHFT
-                                                     &kp LALT      &kp LEFT_CONTROL          &lt 1 SPACE  &kp LEFT_GUI    &lt 2 ENTER  &kp BACKSPACE  &to 3                      &kp RGUI
+                                                     &kp LALT      &kp LEFT_CONTROL          &lt 1 SPACE  &kp LEFT_GUI    &lt 2 ENTER  &kp BACKSPACE  &to 3                      &kp SPACE
             >;
 
             sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN>;
