@@ -139,11 +139,11 @@
 
         Gaming {
             bindings = <
-&kp GRAVE  &mt F1 NUMBER_1  &kp N2  &kp N3    &kp N4     &kp N5                        &trans  &trans  &trans  &trans  &trans  &trans
-&to 0      &kp Q            &kp W   &kp E     &kp R      &kp T                         &trans  &trans  &trans  &trans  &trans  &trans
-&kp LCTRL  &kp A            &kp S   &kp D     &kp F      &kp G                         &trans  &trans  &trans  &trans  &trans  &trans
-&kp LSHFT  &kp Z            &kp X   &kp C     &kp V      &kp B    &kp H        &trans  &trans  &trans  &trans  &trans  &trans  &trans
-                                    &kp LALT  &kp SPACE  &kp TAB  &kp ENTER    &trans  &trans  &trans  &trans
+&kp GRAVE  &mt F1 NUMBER_1  &kp N2  &kp N3    &kp N4     &kp N5                        &trans  &trans    &trans          &trans     &trans  &trans
+&to 0      &kp Q            &kp W   &kp E     &kp R      &kp T                         &trans  &trans    &kp UP_ARROW    &trans     &trans  &trans
+&kp LCTRL  &kp A            &kp S   &kp D     &kp F      &kp G                         &trans  &kp LEFT  &kp DOWN_ARROW  &kp RIGHT  &trans  &trans
+&kp LSHFT  &kp Z            &kp X   &kp C     &kp V      &kp B    &kp H        &trans  &trans  &trans    &trans          &trans     &trans  &trans
+                                    &kp LALT  &kp SPACE  &kp TAB  &kp ENTER    &trans  &trans  &trans    &trans
             >;
         };
     };
