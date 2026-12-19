@@ -75,6 +75,32 @@
             tapping-term-ms = <350>;
             flavor = "tap-preferred";
         };
+
+        HmRwRNH: HmRwRNH {
+            compatible = "zmk,behavior-hold-tap";
+            label = "HMRWRNH";
+            bindings = <&kp>, <&kp>;
+
+            #binding-cells = <2>;
+            tapping-term-ms = <250>;
+            hold-trigger-on-release;
+            flavor = "tap-preferred";
+            hold-trigger-key-positions = <0 1 2 3 4 5 12 13 14 15 16 17 24 25 26 27 28 29 36 37 38 39 40 41 42 50 51 52 53 54 55 56 57>;
+            require-prior-idle-ms = <150>;
+        };
+
+        HmRwLNH: HmRwLNH {
+            compatible = "zmk,behavior-hold-tap";
+            label = "HMRWLNH";
+            bindings = <&kp>, <&kp>;
+
+            #binding-cells = <2>;
+            tapping-term-ms = <250>;
+            hold-trigger-on-release;
+            flavor = "tap-preferred";
+            hold-trigger-key-positions = <6 7 8 9 10 11 18 19 20 21 22 23 30 31 32 33 34 35 43 44 45 46 47 48 49 54 55 56 57 50 51 52 53>;
+            require-prior-idle-ms = <150>;
+        };
     };
 
     keymap {
@@ -89,11 +115,11 @@
             //                     | ALT  | GUI  | LOWER|  ENTER |  | SPACE | RAISE| BSPC  | GUI   |
 
             bindings = <
-&kp ESC    &kp N1             &kp N2                 &kp N3        &kp N4                    &kp N5                                    &kp N6         &kp N7                     &kp N8        &kp N9                  &kp N0    &kp GRAVE
-&kp TAB    &kp Q              &kp W                  &kp E         &kp R                     &kp T                                     &kp Y          &kp U                      &kp I         &kp O                   &kp P     &kp MINUS
-&kp ESC    &HmRwL LEFT_GUI A  &HmRwL LEFT_CONTROL S  &HmRwL TAB D  &HmRwShiftL LEFT_SHIFT F  &kp G                                     &kp H          &HmrwShiftR RIGHT_SHIFT J  &HmRwR TAB K  &HmRwR RIGHT_CONTROL L  &kp SEMI  &kp SQT
-&kp LSHFT  &kp Z              &kp X                  &kp C         &kp V                     &kp B        &kp LBKT        &kp RBKT     &kp N          &kp M                      &kp COMMA     &kp DOT                 &kp FSLH  &kp RSHFT
-                                                     &kp LALT      &kp LEFT_CONTROL          &lt 1 SPACE  &kp LEFT_GUI    &lt 2 ENTER  &kp BACKSPACE  &to 3                      &kp SPACE
+&kp ESC    &kp N1               &kp N2                   &kp N3               &kp N4                    &kp N5                                    &kp N6         &kp N7                     &kp N8                &kp N9                    &kp N0    &kp GRAVE
+&kp TAB    &kp Q                &kp W                    &kp E                &kp R                     &kp T                                     &kp Y          &kp U                      &kp I                 &kp O                     &kp P     &kp MINUS
+&kp ESC    &HmRwLNH LEFT_GUI A  &HmRwLNH LEFT_CONTROL S  &HmRwLNH LEFT_ALT D  &HmRwShiftL LEFT_SHIFT F  &kp G                                     &kp H          &HmrwShiftR RIGHT_SHIFT J  &HmRwRNH RIGHT_ALT K  &HmRwRNH RIGHT_CONTROL L  &kp SEMI  &kp SQT
+&kp LSHFT  &kp Z                &kp X                    &kp C                &kp V                     &kp B        &kp LBKT        &kp RBKT     &kp N          &kp M                      &kp COMMA             &kp DOT                   &kp FSLH  &kp RSHFT
+                                                         &kp LALT             &kp LEFT_CONTROL          &lt 1 SPACE  &kp LEFT_GUI    &lt 2 ENTER  &kp BACKSPACE  &to 3                      &kp SPACE
             >;
 
             sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN>;
